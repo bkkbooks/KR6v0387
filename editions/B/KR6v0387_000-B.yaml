@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0387/b/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太平廣記選輯（卷八十七～一三四）
+  edition:
+    short: b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B17/B17n0089.xml
+    old_id: B17n0089
+hash: sha256:9fe445cb937a13a48d36da4b8692fae84587580e2a1d984f8c30eeb98f8a83b9
